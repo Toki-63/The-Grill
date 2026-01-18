@@ -1,0 +1,287 @@
+/* common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+body{
+    background-color: white;
+    color: black;
+}
+a{
+    text-decoration: none;
+    color: #797575;
+}
+li{
+    list-style: none;
+}
+/* common css end */
+
+/* navbar part start */
+.navbar{
+    display: flex;
+    width: 1707px;
+    margin: auto;
+}
+.fire{
+    margin-top: 17px;
+}
+.navbar ul li img{
+    display: block;
+}
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding-left: 258px;
+    margin-top: 41px;
+}
+.navbar button{
+    display: flex;
+    align-items: center;
+    width: 327px;
+    height: 82px;
+    background-color: #FF6624;
+    border-radius: 20px;
+    font-size: 32px;
+    color: white;
+    margin-top: 41px;
+    margin-left: 60px;
+    border-color: #FF6624;
+}
+.fbt {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-top: 41px;
+    margin-left: 60px;
+}
+.navbar ul li a:hover{
+    color: #FF6624;
+}
+/* navbar part end */
+
+/* banner part start */
+#banner{
+    background-image: url('/images/healthy.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 770px;
+}
+.banner-content h1{
+    font-size: 64px;
+    font-weight: bold;
+    color: #AB0505;
+    padding-top: 276px;
+    padding-left: 1239px;
+}
+.banner-content p{
+    font-size: 32px;
+    color: black;
+    padding-left: 1239px;
+    text-align: center;
+    margin-top: 26px;
+}
+.banner-content button{
+    background-color: #FF6B2C;
+    width: 290px;
+    height: 82px;
+    border-radius: 30px;
+    font-size: 32px;
+    color: white;
+    margin-left: 1428px;
+    margin-top: 60px;
+    border-color: #FF6B2C;
+}
+.banner-content button a {
+    color: white;
+}
+/* banner part end */
+
+/* teste part start */
+h2{
+    margin-top: 77px;
+    margin-left: 803px;
+    font-size: 64px;
+}
+.salad{
+    display: flex;
+    margin-top: 89px;
+    align-items: center;
+}
+.salad h3{
+    font-size: 48px;
+}
+.salad p{
+    font-size: 32px;
+    width: 408px;
+}
+.teste{
+    display: flex;
+    gap: 30px;
+    margin-left: 121px;
+}
+.teste-btn button{
+    background-color: #FF6B2C;
+    width: 290px;
+    height: 82px;
+    border-radius: 30px;
+    font-size: 32px;
+    color: white;
+    margin-left: 855px;
+    margin-top: 108px;
+    border-color: #FF6B2C;
+}
+.teste-btn button a{
+    color: white;
+}
+.salad:hover{
+    background-color: #FF7F48;
+}
+/* teste part end */
+
+/* recipes part start */
+h4{
+    margin-top: 76px;
+    margin-left: 888px;
+    font-size: 64px;
+}
+.four1{
+    display: flex;
+    margin-top: 83px;
+    margin-left: 121px;
+    position: relative;
+}
+.four2{
+    display: flex;
+    margin-left: 121px;
+    position: absolute;
+    top: 2275px;
+}
+.recipes-btn button{
+    background-color: #FF6B2C;
+    width: 290px;
+    height: 82px;
+    border-radius: 30px;
+    font-size: 32px;
+    color: white;
+    margin-left: 855px;
+    margin-top: 360px;
+    border-color: #FF6B2C;
+}
+.recipes-btn button a{
+    color: white;
+}
+/* recipes part end */
+
+/* blog part start */
+h5{
+    font-size: 64px;
+    margin-left: 944px;
+    margin-top: 77px;
+}
+.dot{
+    margin-left: 958px;
+    margin-top: 15px;
+}
+.blog{
+    display: flex;
+    align-items: center;
+    margin-left: 376px;
+    margin-top: 100px;
+}
+.blog h6{
+    font-size: 48px;
+    margin-left: 41px;
+}
+.blog p{
+    font-size: 36px;
+    width: 978px;
+    margin-left: 20px;
+}
+.blog-btn button{
+    background-color: #FF6B2C;
+    width: 290px;
+    height: 82px;
+    border-radius: 30px;
+    font-size: 32px;
+    color: white;
+    margin-left: 855px;
+    margin-top: 136px;
+    border-color: #FF6B2C;
+}
+.blog-btn button a{
+    color: white;
+}
+/* blog part end */
+
+/* footer part start */
+footer{
+    background-color: #FF6624;
+    height: 778px;
+    margin-top: 190px;
+}
+.logo img{
+    margin-left: 203px;
+    margin-top: 24px;
+}
+.ft-contain p{
+    width: 523px;
+    font-size: 36px;
+    margin-left: 317px;
+    color: white;
+}
+.mid{
+    margin-left: 160px;
+}
+.mid ul li a {
+    color: white;
+    font-size: 36px;
+}
+.container{
+    display: flex;
+}
+.news{
+    margin-left: 189px;
+}
+.news h3{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+.news form input{
+    background-color: #FF6624;
+    width: 460px;
+    height: 62px;
+    border-color: white;
+}
+.ft-btn button{
+    margin-top: 39px;
+    width: 138px;
+    height: 59px;
+    color: white;
+    border-radius: 10px;
+    border-color: white;
+}
+.ft-btn button a{
+    color: #FF6624;
+    font-size: 36px;
+    font-weight: bold;
+}
+.ft-contain h3{
+    font-size: 40px;
+    color: white;
+    margin-left: 328px;
+    margin-top: 55px;
+}
+.ft-contain img{
+    margin-left: 320px;
+    margin-top: 29px;
+}
+.news img{
+    margin-top: 57px;
+}
+/* footer part end */
